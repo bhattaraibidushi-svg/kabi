@@ -39,22 +39,7 @@
                     </div>
                 </div>
                 
-                <!-- Social Media Login -->
-                <div class="text-center mb-3">
-                    <p class="mb-2">Or sign up with social media:</p>
-                    <div class="social-login-buttons">
-                        <a href="google_login.php" class="btn btn-outline-danger btn-sm mr-2">
-                            <i class="fab fa-google"></i> Google
-                        </a>
-                        <a href="linkedin_login.php" class="btn btn-outline-primary btn-sm mr-2">
-                            <i class="fab fa-linkedin"></i> LinkedIn
-                        </a>
-                        <a href="facebook_login.php" class="btn btn-outline-primary btn-sm">
-                            <i class="fab fa-facebook"></i> Facebook
-                        </a>
-                    </div>
-                    <small class="form-text text-muted mt-2">You'll be redirected to the social platform to login</small>
-                </div>
+               
                 
                 <div class="text-center">
                     <button type="submit" name="signup" class="btn btn-primary" id="submitBtn">Sign Up</button>

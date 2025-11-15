@@ -113,27 +113,24 @@ header('location: index.php');
           </div>
           </a>
   
-          <div class="box-user modern-user-card">
-            <div class="grid-user">
+          <!-- User Profile Box at Bottom Left -->
+          <div class="box-user modern-user-card" style="position: fixed; bottom: 20px; left: 20px; width: 250px; background: white; border-radius: 15px; padding: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); z-index: 1000; border: 1px solid #e2e8f0;">
+            <div class="grid-user" style="display: flex; align-items: center; gap: 12px;">
               <div>
                 <img
                   src="assets/images/users/<?php echo $user->img ?>"
                   alt="user"
                   class="img-user"
+                  style="width: 45px; height: 45px; border-radius: 50%; object-fit: cover; border: 2px solid #667eea;"
                 />
               </div>
-              <div>
-                <p class="name"><strong><?php if($user->name !== null) {
-                echo $user->name; } ?></strong></p>
-                <p class="username">@<?php echo $user->username; ?></p>
-              </div>
-              <div class="mt-arrow">
-                <img
-                  src="https://i.ibb.co/mRLLwdW/arrow-down.png"
-                  alt=""
-                  height="18.75px"
-                  width="18.75px"
-                />
+              <div style="flex: 1;">
+                <p class="name" style="margin: 0; font-weight: 600; color: #2d3748; font-size: 14px;">
+                  <strong><?php if($user->name !== null) { echo $user->name; } ?></strong>
+                </p>
+                <p class="username" style="margin: 0; color: #718096; font-size: 12px;">
+                  @<?php echo $user->username; ?>
+                </p>
               </div>
             </div>
           </div>
@@ -439,64 +436,12 @@ header('location: index.php');
 
 <style>
   /* Modern Background */
-  .modern-bg {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: -1;
-    overflow: hidden;
-  }
+ 
   
-  .bg-gradient {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    opacity: 0.03;
-  }
   
-  .bg-pattern {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-image: 
-      radial-gradient(circle at 25% 25%, rgba(255,255,255,0.1) 2px, transparent 0),
-      radial-gradient(circle at 75% 75%, rgba(255,255,255,0.1) 1px, transparent 0);
-    background-size: 50px 50px, 30px 30px;
-  }
   
-  /* Modern Layout */
-  .modern-layout {
-    position: relative;
-    z-index: 1;
-  }
   
-  .modern-sidebar {
-    background: rgba(255, 255, 255, 0.95);
-    backdrop-filter: blur(10px);
-    border-right: 1px solid rgba(255, 255, 255, 0.2);
-    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
-  }
-  
-  .modern-main {
-    background: rgba(255, 255, 255, 0.95);
-    backdrop-filter: blur(10px);
-  }
-  
-  .modern-border {
-    border-right: 1px solid rgba(0, 0, 0, 0.08) !important;
-  }
-  
-  .modern-right-sidebar {
-    background: rgba(255, 255, 255, 0.95);
-    backdrop-filter: blur(10px);
-  }
+ 
   
   /* Modern Header */
   .modern-header {
@@ -524,11 +469,7 @@ header('location: index.php');
     font-size: 24px;
   }
   
-  /* Modern Container */
-  .modern-container {
-    padding: 40px 20px;
-    max-width: 800px;
-  }
+
   
   /* Modern Tabs */
   .modern-tabs {
@@ -582,7 +523,7 @@ header('location: index.php');
   .modern-tab-content {
     background: white;
     border-radius: 20px;
-    padding: 40px;
+    /* padding: 40px; */
     box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
     border: 1px solid rgba(0, 0, 0, 0.05);
   }

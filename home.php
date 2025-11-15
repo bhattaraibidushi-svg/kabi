@@ -197,7 +197,7 @@ $notify_count = User::CountNotification($user_id);
               <div class="text-center">
                 <h4 style="font-weight: 600;">You've Signed up Successfully!</h4>
               </div>
-              <p>This is Twitter clone is developed by <span style="font-weight: 700;">Bidushi</span> for learning purpose.</p>
+              <p>This  is developed by <span style="font-weight: 700;">Bidushi</span> for learning purpose.</p>
               <p>The kabi project includes tweet , retweet , quote or even quote the quoted tweet , like tweet and nested comments.
                 You can mention or add hashtag to your tweet , change password or username.
                 Follow or unfollow people. get notification if any action happen. Search users by name or username. and more!

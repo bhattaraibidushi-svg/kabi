@@ -246,10 +246,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                                         <span class="inappropriate-word"><?php echo htmlspecialchars($word); ?></span>
                                     <?php endforeach; ?>
                                 </p>
-                                <p class="text-warning">
-                                    <i class="fas fa-bell"></i>
-                                    User has been notified about the flagged content.
-                                </p>
+                                
                             <?php else: ?>
                                 <p class="text-success">
                                     <i class="fas fa-check-circle"></i>
@@ -294,7 +291,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                                             <tr>
                                                 <th>User</th>
                                                 <th>Post Content</th>
-                                                <th>Stats</th>
+                                                
                                                 <th>Date</th>
                                                 <th>Content Check</th>
                                                 <th>Actions</th>
@@ -341,19 +338,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                                                             </div>
                                                         <?php endif; ?>
                                                     </td>
-                                                    <td>
-                                                        <div class="d-flex flex-column">
-                                                            <span class="badge badge-primary mb-1">
-                                                                <i class="fas fa-comment"></i> <?php echo $tweet->comment_count ?? 0; ?>
-                                                            </span>
-                                                            <span class="badge badge-danger mb-1">
-                                                                <i class="fas fa-heart"></i> <?php echo $tweet->like_count ?? 0; ?>
-                                                            </span>
-                                                            <span class="badge badge-success">
-                                                                <i class="fas fa-retweet"></i> <?php echo $tweet->retweet_count ?? 0; ?>
-                                                            </span>
-                                                        </div>
-                                                    </td>
+                                                    
                                                     <td>
                                                         <?php echo date('M j, Y H:i', strtotime($tweet_date)); ?>
                                                     </td>
@@ -379,11 +364,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                                                                 </button>
                                                             </form>
                                                             
-                                                            <button class="btn btn-sm btn-flag" 
-                                                                    data-toggle="modal" 
-                                                                    data-target="#flagTweetModal<?php echo $tweet_id; ?>">
-                                                                <i class="fas fa-flag"></i> Flag
-                                                            </button>
+                                                          
                                                             
                                                             <button class="btn btn-sm btn-outline-danger" 
                                                                     data-toggle="modal" 
